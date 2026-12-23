@@ -1,5 +1,5 @@
-// Gerado automaticamente via ClickUp API + Gemini em 23/12/2026 00:08:00
-const lastUpdate = '23/12/2026 00:08:00';
+// Gerado automaticamente via ClickUp API + Gemini em 23/12/2026 16:59:19
+const lastUpdate = '23/12/2026 16:59:19';
 const rawData = [
   {
     "id": "17tw8yvcejj",
